@@ -1,0 +1,5 @@
+{
+  "name": "redmine-build-guide",
+  "private": true,
+  "dependencies": { "docx": "^9.7.1" }
+}
